@@ -68,7 +68,7 @@ This ensures:
 
 ---
 
-## 📉 Model Selection
+## Model Selection
 
 ### Elbow Method
 
@@ -109,7 +109,7 @@ Yes. Silhouette score measures mathematical separation, not business relevance. 
 
 ---
 
-## 🔍 Critical Analysis
+## Critical Analysis
 
 ### Limitation of K-Means
 
@@ -137,3 +137,27 @@ Yes. Silhouette score measures mathematical separation, not business relevance. 
 
 ## Project Structure
 
+ML_Assignment_3/
+│
+├── Data/
+│ ├── Mall_Customers.csv
+│ └── scaled_data.csv
+│
+├── eda.ipynb
+├── preprocessing.ipynb
+├── clustering.ipynb
+└── README.md
+
+
+---
+
+## Conclusion
+
+This project demonstrates an end to end clustering pipeline including EDA, preprocessing, model selection, evaluation, and interpretation. K-Means successfully identified meaningful customer segments that can support targeted marketing strategies and business decision making.
+
+---
+
+## Author
+
+Abdul Rehman  
+Machine Learning Student
